@@ -20,7 +20,7 @@ jobs:
         run: docker build -t docker_db .
 
       - name: Run Container
-        run: docker run docker_db
+        run: docker run ml-docker_db
 
    - name: Deploy Application
         run: docker run ml-docker_db
