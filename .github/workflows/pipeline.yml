@@ -25,5 +25,5 @@ jobs:
       - name: Run Container
         run: docker run ml-docker_db
 
-   - name: Deploy Application
+      - name: Deploy Application
         run: docker run ml-docker_db
