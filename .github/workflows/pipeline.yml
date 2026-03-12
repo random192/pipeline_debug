@@ -9,15 +9,18 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v3
-
+      - name: Install Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
       - name: Install dependencies
-        run: pip install -r requirement.txt
+        run: pip install -r requirements.txt
 
       - name: Run Tests
         run: pytest
 
       - name: Build Docker
-        run: docker build -t docker_db .
+        run: docker build -t ml-docker_db .
 
       - name: Run Container
         run: docker run ml-docker_db
